@@ -1,0 +1,5 @@
+{
+  "name": "纳龙系统管理平台",
+  "description": "纳龙健康科技股份有限公司系统管理模块，包含组织管理、用户管理、角色管理及菜单管理。",
+  "requestFramePermissions": []
+}
